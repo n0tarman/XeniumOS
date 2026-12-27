@@ -183,6 +183,9 @@ The code sits in unused space behind two web pages: `FlashForm.asp` (476 bytes f
   `install` puts the code over the old server. If the data is missing or damaged, the old
   server stays.
 
+## CPLD update
+- https://github.com/n0tarman/OpenXenium has the CPLD code for 4MB support
+
 ## Disclaimer and credits
 - I am NOT the creator of XeniumOS - that's Team Xodus, shout out to them for their hard work many years ago and any one else who was involved. Shoutout to Ryzee119 for his work the OpenXenium. Apolgies if i missed anyone. 
 
