@@ -1,0 +1,4 @@
+XeniumOS_2.3.5.bin
+tests
+out/*
+!/out/XeniumOS_3.0.0.bin
