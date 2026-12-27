@@ -1,6 +1,6 @@
 # XeniumOS 3.0.0
 
-Based on the unnoficial release of XeniumOS 2.3.5 - with 4MB OpenXenium suport, 12 launch items, large hard drive fixes, the
+Based on the unnoficial release of XeniumOS 2.3.5 - with 4MB OpenXenium suport, 12 launch (BIOS) items, large hard drive fixes, the
 PrometheOS FTP server, working skins, faster menus and a fix for the long wait on consoles
 without a DVD drive.
 
@@ -182,3 +182,7 @@ The code sits in unused space behind two web pages: `FlashForm.asp` (476 bytes f
 - The code is in flash at 0x1F8000 (was unused). The loader copies 16 KB more to RAM, and
   `install` puts the code over the old server. If the data is missing or damaged, the old
   server stays.
+
+## Disclaimer and credits
+- I am NOT the creator of XeniumOS - that's Team Xodus, shout out to them for their hard work many years ago and any one else who was involved. Shoutout to Ryzee119 for his work the OpenXenium. Apolgies if i missed anyone. 
+
